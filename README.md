@@ -1,3 +1,4 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E1116,50:58A6FF,100:E879F9&height=160&section=header&text=yhwu%20dev&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=building%20in%20public%20—%20a%20new%20project%20every%20day&descSize=16&descAlignY=58" width="100%" />
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Hey%2C+I'm+yhwu+dev+%F0%9F%91%8B;Building+in+public%2C+every+day." alt="Hey, I'm yhwu dev" />
