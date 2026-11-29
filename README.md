@@ -11,7 +11,7 @@
 
 Developer from **Nepal** 🇳🇵 building open-source apps in public.
 
-- 🎵 Currently building **yhwu-music** — an open-source music player for Android and desktop
+- 🎵 Currently building **Tunvio** — an open-source music player for Android and desktop
 - 🚀 One new project every day, and the older ones keep moving too
 - 🛠️ I like Android apps, web tools, bots and small utilities that actually work
 - 🤖 Interested in AI features that make apps genuinely more useful
@@ -45,7 +45,7 @@ Developer from **Nepal** 🇳🇵 building open-source apps in public.
 ### 📌 Recent projects
 
 <div align="center">
-<a href="https://github.com/dev-yhwu/yhwu-music"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev-yhwu&repo=yhwu-music&theme=dark&bg_color=0E1116&title_color=C084FC&text_color=C9D1D9&icon_color=E879F9&hide_border=true" alt="yhwu-music repository card" /></a>
+<a href="https://github.com/dev-yhwu/yhwu-music"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev-yhwu&repo=tunvio&theme=dark&bg_color=0E1116&title_color=C084FC&text_color=C9D1D9&icon_color=E879F9&hide_border=true" alt="yhwu-music repository card" /></a>
 </div>
 
 <p align="center"><a href="https://github.com/dev-yhwu?tab=repositories"><img src="https://img.shields.io/badge/-Click%20Here%20For%20All%20My%20Repos-0E1116?style=for-the-badge&logo=github&logoColor=58A6FF" alt="All my repos" /></a></p>
