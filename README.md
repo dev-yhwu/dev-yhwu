@@ -45,8 +45,26 @@ Developer from **Nepal** 🇳🇵 building open-source apps in public.
 ### 📌 Recent projects
 
 <div align="center">
-<a href="https://github.com/dev-yhwu/yhwu-music"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev-yhwu&repo=tunvio&theme=dark&bg_color=0E1116&title_color=C084FC&text_color=C9D1D9&icon_color=E879F9&hide_border=true" alt="yhwu-music repository card" /></a>
+<a href="https://github.com/dev-yhwu/tunvio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev-yhwu&repo=tunvio&theme=dark&bg_color=0E1116&title_color=C084FC&text_color=C9D1D9&icon_color=E879F9&hide_border=true" alt="Tunvio repository card" /></a>
 </div>
+
+**Tunvio** — open-source Android music player ([website](https://tunviomusic.vercel.app)) · v1.18.0 live, anonymous playback, synced lyrics, downloads, EQ, and a from-scratch rebuild in progress.
+
+One new project a day since 29 Nov 2026 — each one small, finished the same day, and working end to end:
+
+- 🎵 [Tunvio](https://github.com/dev-yhwu/tunvio) — Android music player (29 Nov – now)
+- 🎮 [beat-tap](https://github.com/dev-yhwu/beat-tap) — rhythm-tap browser game (30 Nov)
+- 🔀 [playlist-converter](https://github.com/dev-yhwu/playlist-converter) — song-list converter, text/CSV/tracklist (1 Dec)
+- 🎤 [lyrics-cli](https://github.com/dev-yhwu/lyrics-cli) — timed lyrics in the terminal (2 Dec)
+- 👀 [release-watcher](https://github.com/dev-yhwu/release-watcher) — GitHub release summaries, no token needed (3 Dec)
+- 📊 [listening-stats-visualiser](https://github.com/dev-yhwu/listening-stats-visualiser) — Tunvio backup file → charts (4 Dec)
+- 🗂️ [portfolio](https://github.com/dev-yhwu/portfolio) — this profile's project page (5 Dec)
+- 🔥 [habit-tracker](https://github.com/dev-yhwu/habit-tracker) — Streaks, a small habit tracker (6 Dec)
+- 🧹 [download-tidy](https://github.com/dev-yhwu/download-tidy) — sorts a messy Downloads folder, with undo (7 Dec)
+- 🟩 [heatmap-generator](https://github.com/dev-yhwu/heatmap-generator) — GitHub-style contribution heatmap from any date list (8 Dec)
+- 🇳🇵 [nepali-date-converter](https://github.com/dev-yhwu/nepali-date-converter) — Bikram Sambat ↔ Gregorian date converter with month view (9 Dec)
+
+Also running: [Tunvio website](https://tunviomusic.vercel.app) · [Tunvio backend stats](https://tunvio-backend.vercel.app/api/stats)
 
 <p align="center"><a href="https://github.com/dev-yhwu?tab=repositories"><img src="https://img.shields.io/badge/-Click%20Here%20For%20All%20My%20Repos-0E1116?style=for-the-badge&logo=github&logoColor=58A6FF" alt="All my repos" /></a></p>
 
