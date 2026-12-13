@@ -48,7 +48,7 @@ Developer from **Nepal** 🇳🇵 building open-source apps in public.
 <a href="https://github.com/dev-yhwu/tunvio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev-yhwu&repo=tunvio&theme=dark&bg_color=0E1116&title_color=C084FC&text_color=C9D1D9&icon_color=E879F9&hide_border=true" alt="Tunvio repository card" /></a>
 </div>
 
-**Tunvio** — open-source Android music player ([website](https://tunviomusic.vercel.app)) · v1.19.0 live, anonymous playback, synced lyrics, downloads, EQ, listening-history restore, and a from-scratch rebuild in progress.
+**Tunvio** — open-source Android music player ([website](https://tunviomusic.vercel.app)) · v1.23.0 live, anonymous playback, synced lyrics, downloads, EQ, playlist sharing, Auto Picks, Wrapped, and a from-scratch rebuild in progress.
 
 One new project a day since 29 Nov 2026 — each one small, finished the same day, and working end to end:
 
@@ -66,6 +66,7 @@ One new project a day since 29 Nov 2026 — each one small, finished the same da
 - 💾 [workspace-backup](https://github.com/dev-yhwu/workspace-backup) — dated zip backups of project folders, secrets never included (10 Dec)
 - 🃏 [memory-match](https://github.com/dev-yhwu/memory-match) — memory card game, three levels, keyboard-playable (11 Dec)
 - 🧾 [expense-tracker](https://github.com/dev-yhwu/expense-tracker) — tiny terminal expense log with monthly summaries and CSV export (12 Dec)
+- ⌨️ [nepali-typing](https://github.com/dev-yhwu/nepali-typing) — Roman Nepali → Devanagari typing helper, fully offline (13 Dec)
 
 Also running: [Tunvio website](https://tunviomusic.vercel.app) · [Tunvio backend stats](https://tunvio-backend.vercel.app/api/stats)
 
