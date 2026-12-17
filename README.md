@@ -67,7 +67,12 @@ One new project a day since 29 Nov 2026 — each one small, finished the same da
 - 🃏 [memory-match](https://github.com/dev-yhwu/memory-match) — memory card game, three levels, keyboard-playable (11 Dec)
 - 🧾 [expense-tracker](https://github.com/dev-yhwu/expense-tracker) — tiny terminal expense log with monthly summaries and CSV export (12 Dec)
 - ⌨️ [nepali-typing](https://github.com/dev-yhwu/nepali-typing) — Roman Nepali → Devanagari typing helper, fully offline (13 Dec)
+
 - 🍅 [pomodoro-bot](https://github.com/dev-yhwu/pomodoro-bot) — Discord study-timer bot, per-person pomodoro sessions (14 Dec)
+
+- 📈 [csv-chart](https://github.com/dev-yhwu/csv-chart) — paste CSV, get a bar/line chart, fully offline (15 Dec)
+- 👯 [dupe-finder](https://github.com/dev-yhwu/dupe-finder) — duplicate files + biggest folders, dry-run delete (16 Dec)
+- 🐍 [snake-game](https://github.com/dev-yhwu/snake-game) — browser snake, keyboard/swipe/pad, tested logic (17 Dec)
 
 Also running: [Tunvio website](https://tunviomusic.vercel.app) · [Tunvio backend stats](https://tunvio-backend.vercel.app/api/stats)
 
