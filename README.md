@@ -73,6 +73,7 @@ One new project a day since 29 Nov 2026 — each one small, finished the same da
 - 📈 [csv-chart](https://github.com/dev-yhwu/csv-chart) — paste CSV, get a bar/line chart, fully offline (15 Dec)
 - 👯 [dupe-finder](https://github.com/dev-yhwu/dupe-finder) — duplicate files + biggest folders, dry-run delete (16 Dec)
 - 🐍 [snake-game](https://github.com/dev-yhwu/snake-game) — browser snake, keyboard/swipe/pad, tested logic (17 Dec)
+- 🌦️ [mausam-cli](https://github.com/dev-yhwu/mausam-cli) — Day 21, weather in your terminal, no API key (18 Dec)
 
 Also running: [Tunvio website](https://tunviomusic.vercel.app) · [Tunvio backend stats](https://tunvio-backend.vercel.app/api/stats)
 
