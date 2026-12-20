@@ -76,6 +76,7 @@ One new project a day since 29 Nov 2026 — each one small, finished the same da
 
 - 🌦️ [mausam-cli](https://github.com/dev-yhwu/mausam-cli) — weather in the terminal via Open-Meteo, no API key (18 Dec)
 - 🔗 [md-link-check](https://github.com/dev-yhwu/md-link-check) — broken Markdown link checker, offline local checks + optional online (19 Dec)
+- 🔀 [text-diff](https://github.com/dev-yhwu/text-diff) — paste two texts, see which lines changed, fully offline (20 Dec)
 
 Also running: [Tunvio website](https://tunviomusic.vercel.app) · [Tunvio backend stats](https://tunvio-backend.vercel.app/api/stats)
 
