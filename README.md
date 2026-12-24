@@ -48,7 +48,7 @@ Developer from **Nepal** 🇳🇵 building open-source apps in public.
 <a href="https://github.com/dev-yhwu/tunvio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=dev-yhwu&repo=tunvio&theme=dark&bg_color=0E1116&title_color=C084FC&text_color=C9D1D9&icon_color=E879F9&hide_border=true" alt="Tunvio repository card" /></a>
 </div>
 
-**Tunvio** — open-source Android music player ([website](https://tunviomusic.vercel.app)) · v2.0.0 live, anonymous playback, synced lyrics, downloads, EQ, playlist sharing, Auto Picks, Wrapped, and a from-scratch rebuild in progress.
+**Tunvio** — open-source Android music player ([website](https://tunviomusic.vercel.app)) · v2.0.0 live, fast smooth playback, anonymous listening, synced lyrics, downloads, EQ, playlist sharing, Auto Picks and Wrapped.
 
 One new project a day since 29 Nov 2026 — each one small, finished the same day, and working end to end:
 
@@ -77,8 +77,10 @@ One new project a day since 29 Nov 2026 — each one small, finished the same da
 - 🌦️ [mausam-cli](https://github.com/dev-yhwu/mausam-cli) — weather in the terminal via Open-Meteo, no API key (18 Dec)
 - 🔗 [md-link-check](https://github.com/dev-yhwu/md-link-check) — broken Markdown link checker, offline local checks + optional online (19 Dec)
 - 🔀 [text-diff](https://github.com/dev-yhwu/text-diff) — paste two texts, see which lines changed, fully offline (20 Dec)
-- 🪵 [log-summariser](https://github.com/dev-yhwu/log-summariser) — point it at a log file, get levels, errors and repeated messages (21 Dec)
-- 🧩 [merge-tiles](https://github.com/dev-yhwu/merge-tiles) — 2048-style tile-merging browser game, tested logic (22 Dec)
+- 📜 [log-summariser](https://github.com/dev-yhwu/log-summariser) — summarise log files by level, hour and repeated errors (21 Dec)
+- 🧩 [merge-tiles](https://github.com/dev-yhwu/merge-tiles) — 2048-style merge game, keyboard/touch, tested logic (22 Dec)
+- ⏰ [cron-explain](https://github.com/dev-yhwu/cron-explain) — cron expressions explained in plain English, with next runs (23 Dec)
+- 🌍 [quake-watch](https://github.com/dev-yhwu/quake-watch) — recent earthquakes near Nepal from the USGS API, no key needed (24 Dec)
 
 Also running: [Tunvio website](https://tunviomusic.vercel.app) · [Tunvio backend stats](https://tunvio-backend.vercel.app/api/stats)
 
